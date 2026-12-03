@@ -1,0 +1,27 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Node (web apps)
+node_modules/
+apps/*/dist/
+src/remy/webui/
+
+# Remy runtime data
+.remy/
+data/
+
+# Env / secrets
+.env
+*.log
+.DS_Store
+
+# Editor / local
+.cursor/

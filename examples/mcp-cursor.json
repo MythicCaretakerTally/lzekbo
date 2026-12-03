@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "remy-trading": {
+      "command": "remy",
+      "args": ["mcp"]
+    }
+  }
+}

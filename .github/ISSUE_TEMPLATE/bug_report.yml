@@ -1,0 +1,36 @@
+name: Bug report
+description: Something broken in Remy SDK
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug. Include `remy doctor` output when possible.
+        **Do not** paste API keys or `~/.remy` secrets.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Expected vs actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps or commands.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / environment
+      placeholder: "remy 2026.x · Python 3.12 · macOS/Linux/Windows"
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: remy doctor (optional)
+      render: shell

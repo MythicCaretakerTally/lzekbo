@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "remy-trading": {
+      "url": "http://127.0.0.1:18792/mcp"
+    }
+  }
+}
